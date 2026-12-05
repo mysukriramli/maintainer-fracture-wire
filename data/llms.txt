@@ -1,19 +1,19 @@
 # Maintainer Fracture Wire
-> Last updated: 2026-12-05T08:03:26.751316+00:00 UTC | Autonomous Package Abandonment & Continuity Radar
+> Last updated: 2026-12-05T20:41:53.972430+00:00 UTC | Autonomous Package Abandonment & Continuity Radar
 > Evaluates open-source package bus factor, release interval decay, and downstream blast radius.
 
 ## Active Maintainer Fracture Directives
 | Package | Ecosystem | Fracture Score | Directive | Last Release (Days) | Maintainers | Recommended Alternatives |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **six** | `pypi` | `60.0` | `VENDOR_PACKAGE` | 731d | 1 | builtins |
-| **requests** | `pypi` | `46.8` | `MAINTAINER_HEALTHY` | 204d | 1 | httpx, aiohttp |
+| **requests** | `pypi` | `46.8` | `MAINTAINER_HEALTHY` | 205d | 1 | httpx, aiohttp |
 | **lodash** | `npm` | `46.8` | `MAINTAINER_HEALTHY` | 248d | 1 | radash, remeda |
-| **urllib3** | `pypi` | `30.3` | `MAINTAINER_HEALTHY` | 80d | 1 | httpx |
-| **pyyaml** | `pypi` | `30.3` | `MAINTAINER_HEALTHY` | 14d | 1 | ruamel.yaml |
+| **urllib3** | `pypi` | `30.3` | `MAINTAINER_HEALTHY` | 81d | 1 | httpx |
+| **pyyaml** | `pypi` | `30.3` | `MAINTAINER_HEALTHY` | 15d | 1 | ruamel.yaml |
 | **peewee** | `pypi` | `30.3` | `MAINTAINER_HEALTHY` | 59d | 1 | sqlalchemy, tortoise-orm |
-| **tornado** | `pypi` | `30.3` | `MAINTAINER_HEALTHY` | 2d | 1 | fastapi, asyncio |
-| **axios** | `npm` | `30.3` | `MAINTAINER_HEALTHY` | 2d | 1 | ky, fetch, got |
-| **chalk** | `npm` | `30.3` | `MAINTAINER_HEALTHY` | 69d | 1 | kleur, picocolors |
-| **commander** | `npm` | `19.5` | `MAINTAINER_HEALTHY` | 28d | 2 | yargs, cac |
+| **tornado** | `pypi` | `30.3` | `MAINTAINER_HEALTHY` | 3d | 1 | fastapi, asyncio |
+| **axios** | `npm` | `30.3` | `MAINTAINER_HEALTHY` | 3d | 1 | ky, fetch, got |
+| **chalk** | `npm` | `30.3` | `MAINTAINER_HEALTHY` | 70d | 1 | kleur, picocolors |
+| **commander** | `npm` | `19.5` | `MAINTAINER_HEALTHY` | 29d | 2 | yargs, cac |
 | **express** | `npm` | `8.7` | `MAINTAINER_HEALTHY` | 57d | 5 | fastify, koa |
-| **moment** | `npm` | `8.7` | `MAINTAINER_HEALTHY` | 81d | 6 | date-fns, dayjs, luxon |
+| **moment** | `npm` | `8.7` | `MAINTAINER_HEALTHY` | 82d | 6 | date-fns, dayjs, luxon |
