@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-28T22:43:40.415314+00:00",
+    "generated_at_utc": "2026-12-29T07:25:17.694693+00:00",
     "schema_version": "1.0.0",
     "packages_evaluated": 12,
     "scoring_rule": "FractureScore = f(ReleaseStaleness, MaintainerConcentration, DownstreamReach)"
@@ -11,7 +11,7 @@
       "ecosystem": "pypi",
       "purl": "pkg:pypi/six@1.17.0",
       "latest_version": "1.17.0",
-      "days_since_last_release": 754.2,
+      "days_since_last_release": 754.6,
       "estimated_maintainer_count": 1,
       "direct_dependents": 1000,
       "fracture_probability_score": 60.0,
@@ -30,15 +30,15 @@
       "ecosystem": "pypi",
       "purl": "pkg:pypi/requests@2.34.2",
       "latest_version": "2.34.2",
-      "days_since_last_release": 228.1,
+      "days_since_last_release": 228.5,
       "estimated_maintainer_count": 1,
       "direct_dependents": 1000,
       "fracture_probability_score": 46.8,
       "directive": "MAINTAINER_HEALTHY",
       "confidence": 0.95,
       "reason_codes": [
-        "RELEASE_CADENCE_HEALTHY",
-        "SINGLE_MAINTAINER_CONCENTRATION"
+        "SINGLE_MAINTAINER_CONCENTRATION",
+        "RELEASE_CADENCE_HEALTHY"
       ],
       "alternatives": [
         "httpx",
@@ -50,15 +50,15 @@
       "ecosystem": "npm",
       "purl": "pkg:npm/lodash@4.18.1",
       "latest_version": "4.18.1",
-      "days_since_last_release": 271.1,
+      "days_since_last_release": 271.4,
       "estimated_maintainer_count": 1,
       "direct_dependents": 1000,
       "fracture_probability_score": 46.8,
       "directive": "MAINTAINER_HEALTHY",
       "confidence": 0.95,
       "reason_codes": [
-        "RELEASE_CADENCE_HEALTHY",
-        "SINGLE_MAINTAINER_CONCENTRATION"
+        "SINGLE_MAINTAINER_CONCENTRATION",
+        "RELEASE_CADENCE_HEALTHY"
       ],
       "alternatives": [
         "radash",
@@ -70,15 +70,15 @@
       "ecosystem": "npm",
       "purl": "pkg:npm/chalk@6.0.1",
       "latest_version": "6.0.1",
-      "days_since_last_release": 92.8,
+      "days_since_last_release": 93.2,
       "estimated_maintainer_count": 1,
       "direct_dependents": 1000,
       "fracture_probability_score": 36.9,
       "directive": "MAINTAINER_HEALTHY",
       "confidence": 0.95,
       "reason_codes": [
-        "RELEASE_CADENCE_HEALTHY",
-        "SINGLE_MAINTAINER_CONCENTRATION"
+        "SINGLE_MAINTAINER_CONCENTRATION",
+        "RELEASE_CADENCE_HEALTHY"
       ],
       "alternatives": [
         "kleur",
@@ -90,15 +90,15 @@
       "ecosystem": "pypi",
       "purl": "pkg:pypi/urllib3@2.8.1",
       "latest_version": "2.8.1",
-      "days_since_last_release": 13.7,
+      "days_since_last_release": 14.0,
       "estimated_maintainer_count": 1,
       "direct_dependents": 1000,
       "fracture_probability_score": 30.3,
       "directive": "MAINTAINER_HEALTHY",
       "confidence": 0.95,
       "reason_codes": [
-        "RELEASE_CADENCE_HEALTHY",
-        "SINGLE_MAINTAINER_CONCENTRATION"
+        "SINGLE_MAINTAINER_CONCENTRATION",
+        "RELEASE_CADENCE_HEALTHY"
       ],
       "alternatives": [
         "httpx"
@@ -109,15 +109,15 @@
       "ecosystem": "pypi",
       "purl": "pkg:pypi/pyyaml@6.0.5",
       "latest_version": "6.0.5",
-      "days_since_last_release": 13.9,
+      "days_since_last_release": 14.3,
       "estimated_maintainer_count": 1,
       "direct_dependents": 1000,
       "fracture_probability_score": 30.3,
       "directive": "MAINTAINER_HEALTHY",
       "confidence": 0.95,
       "reason_codes": [
-        "RELEASE_CADENCE_HEALTHY",
-        "SINGLE_MAINTAINER_CONCENTRATION"
+        "SINGLE_MAINTAINER_CONCENTRATION",
+        "RELEASE_CADENCE_HEALTHY"
       ],
       "alternatives": [
         "ruamel.yaml"
@@ -128,15 +128,15 @@
       "ecosystem": "pypi",
       "purl": "pkg:pypi/peewee@4.5.5",
       "latest_version": "4.5.5",
-      "days_since_last_release": 1.9,
+      "days_since_last_release": 2.3,
       "estimated_maintainer_count": 1,
       "direct_dependents": 1000,
       "fracture_probability_score": 30.3,
       "directive": "MAINTAINER_HEALTHY",
       "confidence": 0.95,
       "reason_codes": [
-        "RELEASE_CADENCE_HEALTHY",
-        "SINGLE_MAINTAINER_CONCENTRATION"
+        "SINGLE_MAINTAINER_CONCENTRATION",
+        "RELEASE_CADENCE_HEALTHY"
       ],
       "alternatives": [
         "sqlalchemy",
@@ -148,15 +148,15 @@
       "ecosystem": "pypi",
       "purl": "pkg:pypi/tornado@6.6.2",
       "latest_version": "6.6.2",
-      "days_since_last_release": 26.1,
+      "days_since_last_release": 26.5,
       "estimated_maintainer_count": 1,
       "direct_dependents": 1000,
       "fracture_probability_score": 30.3,
       "directive": "MAINTAINER_HEALTHY",
       "confidence": 0.95,
       "reason_codes": [
-        "RELEASE_CADENCE_HEALTHY",
-        "SINGLE_MAINTAINER_CONCENTRATION"
+        "SINGLE_MAINTAINER_CONCENTRATION",
+        "RELEASE_CADENCE_HEALTHY"
       ],
       "alternatives": [
         "fastapi",
@@ -168,15 +168,15 @@
       "ecosystem": "npm",
       "purl": "pkg:npm/axios@1.23.0",
       "latest_version": "1.23.0",
-      "days_since_last_release": 6.2,
+      "days_since_last_release": 6.5,
       "estimated_maintainer_count": 1,
       "direct_dependents": 1000,
       "fracture_probability_score": 30.3,
       "directive": "MAINTAINER_HEALTHY",
       "confidence": 0.95,
       "reason_codes": [
-        "RELEASE_CADENCE_HEALTHY",
-        "SINGLE_MAINTAINER_CONCENTRATION"
+        "SINGLE_MAINTAINER_CONCENTRATION",
+        "RELEASE_CADENCE_HEALTHY"
       ],
       "alternatives": [
         "ky",
@@ -189,7 +189,7 @@
       "ecosystem": "npm",
       "purl": "pkg:npm/commander@15.1.0",
       "latest_version": "15.1.0",
-      "days_since_last_release": 51.9,
+      "days_since_last_release": 52.2,
       "estimated_maintainer_count": 2,
       "direct_dependents": 1000,
       "fracture_probability_score": 19.5,
@@ -208,7 +208,7 @@
       "ecosystem": "npm",
       "purl": "pkg:npm/moment@2.31.0",
       "latest_version": "2.31.0",
-      "days_since_last_release": 104.9,
+      "days_since_last_release": 105.3,
       "estimated_maintainer_count": 6,
       "direct_dependents": 1000,
       "fracture_probability_score": 15.3,
@@ -228,7 +228,7 @@
       "ecosystem": "npm",
       "purl": "pkg:npm/express@5.3.0",
       "latest_version": "5.3.0",
-      "days_since_last_release": 80.4,
+      "days_since_last_release": 80.8,
       "estimated_maintainer_count": 5,
       "direct_dependents": 1000,
       "fracture_probability_score": 8.7,
