@@ -1,11 +1,11 @@
 # Maintainer Fracture Wire
-> Last updated: 2027-01-01T20:04:47.672248+00:00 UTC | Autonomous Package Abandonment & Continuity Radar
+> Last updated: 2027-01-02T06:47:35.969691+00:00 UTC | Autonomous Package Abandonment & Continuity Radar
 > Evaluates open-source package bus factor, release interval decay, and downstream blast radius.
 
 ## Active Maintainer Fracture Directives
 | Package | Ecosystem | Fracture Score | Directive | Last Release (Days) | Maintainers | Recommended Alternatives |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **six** | `pypi` | `60.0` | `VENDOR_PACKAGE` | 758d | 1 | builtins |
+| **six** | `pypi` | `60.0` | `VENDOR_PACKAGE` | 759d | 1 | builtins |
 | **requests** | `pypi` | `46.8` | `MAINTAINER_HEALTHY` | 232d | 1 | httpx, aiohttp |
 | **lodash** | `npm` | `46.8` | `MAINTAINER_HEALTHY` | 275d | 1 | radash, remeda |
 | **chalk** | `npm` | `36.9` | `MAINTAINER_HEALTHY` | 97d | 1 | kleur, picocolors |
@@ -16,4 +16,4 @@
 | **axios** | `npm` | `30.3` | `MAINTAINER_HEALTHY` | 10d | 1 | ky, fetch, got |
 | **commander** | `npm` | `19.5` | `MAINTAINER_HEALTHY` | 56d | 2 | yargs, cac |
 | **moment** | `npm` | `15.3` | `MAINTAINER_HEALTHY` | 109d | 6 | date-fns, dayjs, luxon |
-| **express** | `npm` | `8.7` | `MAINTAINER_HEALTHY` | 84d | 5 | fastify, koa |
+| **express** | `npm` | `8.7` | `MAINTAINER_HEALTHY` | 85d | 5 | fastify, koa |
